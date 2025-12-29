@@ -1,0 +1,12 @@
+python-dotenv
+langchain
+supabase
+sentence_transformers
+"langchain[google-genai]"
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+google-generativeai
+torch
+numpy
+transformers
